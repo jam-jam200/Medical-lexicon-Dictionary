@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+@theme {
+  --color-purple: #8B5CF6;
+  --color-purple-light: #A78BFA;
+  --color-purple-dark: #7C3AED;
+  --color-purple-glow: rgba(139, 92, 246, 0.15);
+  --color-purple-subtle: rgba(139, 92, 246, 0.08);
+  --color-surface: #0F0F14;
+  --color-surface-raised: #1A1A24;
+  --color-surface-overlay: #22222E;
+  --color-border: #2A2A3A;
+  --color-border-light: #35354A;
+  --color-text-primary: #F0F0F5;
+  --color-text-secondary: #A0A0B8;
+  --color-text-muted: #6B6B85;
+  --color-error: #EF4444;
+  --color-error-surface: rgba(239, 68, 68, 0.1);
+  --color-success: #34D399;
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  margin: 0;
+}
